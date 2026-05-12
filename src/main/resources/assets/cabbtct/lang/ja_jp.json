@@ -1,0 +1,7 @@
+{
+  "block.cabbtct.grave": "墓",
+  "item.cabbtct.grave": "墓",
+  "itemGroup.cabbtct.tab": "桜の木の下に屍体は埋まっている",
+  "message.cabbtct.no_permission": "この墓を壊す権限がありません。",
+  "message.cabbtct.grave_placed": "あなたの遺品は %s, %s, %s に眠っています。"
+}

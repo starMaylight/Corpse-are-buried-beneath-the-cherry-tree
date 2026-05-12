@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cabbtct:block/grave" },
+    "facing=east":  { "model": "cabbtct:block/grave", "y": 90 },
+    "facing=south": { "model": "cabbtct:block/grave", "y": 180 },
+    "facing=west":  { "model": "cabbtct:block/grave", "y": 270 }
+  }
+}

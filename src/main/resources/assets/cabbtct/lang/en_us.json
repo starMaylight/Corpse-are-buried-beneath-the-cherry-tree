@@ -1,0 +1,7 @@
+{
+  "block.cabbtct.grave": "Grave",
+  "item.cabbtct.grave": "Grave",
+  "itemGroup.cabbtct.tab": "Corpse are buried beneath the cherry tree",
+  "message.cabbtct.no_permission": "You don't have permission to break this grave.",
+  "message.cabbtct.grave_placed": "Your belongings rest at %s, %s, %s."
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "base":     "cabbtct:block/grave_base",
+    "stone":    "cabbtct:block/grave_stone",
+    "particle": "cabbtct:block/grave_base"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to":   [16, 4, 16],
+      "faces": {
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#base", "cullface": "down" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#base" },
+        "north": { "uv": [0, 12, 16, 16], "texture": "#base", "cullface": "north" },
+        "south": { "uv": [0, 12, 16, 16], "texture": "#base", "cullface": "south" },
+        "east":  { "uv": [0, 12, 16, 16], "texture": "#base", "cullface": "east" },
+        "west":  { "uv": [0, 12, 16, 16], "texture": "#base", "cullface": "west" }
+      }
+    },
+    {
+      "from": [3, 4, 2],
+      "to":   [13, 14, 6],
+      "faces": {
+        "down":  { "uv": [0, 0, 10, 4],  "texture": "#stone" },
+        "up":    { "uv": [0, 0, 10, 4],  "texture": "#stone" },
+        "north": { "uv": [0, 0, 10, 10], "texture": "#stone" },
+        "south": { "uv": [0, 0, 10, 10], "texture": "#stone" },
+        "east":  { "uv": [0, 0, 4, 10],  "texture": "#stone" },
+        "west":  { "uv": [0, 0, 4, 10],  "texture": "#stone" }
+      }
+    }
+  ]
+}
